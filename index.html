@@ -951,40 +951,23 @@
     .booking-main-btn:disabled,
     .booking-secondary-btn:disabled { opacity: 0.55; cursor: not-allowed; }
   </style>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/bf-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/bf.css">
 </head>
 <body>
 
-<!-- ══ HEADER ══ -->
-<div class="site-header">
-  <div class="topbar">
-    <div class="topbar-track">
-      <span class="topbar-item">BUMPER FIX<span class="topbar-sep"></span></span>
-      <span class="topbar-item">San Diego Mobile Bumper Repair<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Professional Cosmetic Auto Body Repair<span class="topbar-sep"></span></span>
-      <span class="topbar-item">We Come to Your Home or Office<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Fast Quotes · Clean Repairs · No Shop Drop-Off<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Serving San Diego County<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Call <a href="tel:+18589880325">(858) 988-0325</a><span class="topbar-sep"></span></span>
-      <!-- duplicate for loop -->
-      <span class="topbar-item">BUMPER FIX<span class="topbar-sep"></span></span>
-      <span class="topbar-item">San Diego Mobile Bumper Repair<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Professional Cosmetic Auto Body Repair<span class="topbar-sep"></span></span>
-      <span class="topbar-item">We Come to Your Home or Office<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Fast Quotes · Clean Repairs · No Shop Drop-Off<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Serving San Diego County<span class="topbar-sep"></span></span>
-      <span class="topbar-item">Call <a href="tel:+18589880325">(858) 988-0325</a><span class="topbar-sep"></span></span>
-    </div>
-  </div>
-  <nav>
-    <a class="nav-brand" href="/">
-      <img src="logo.svg" alt="Bumper Fix" class="nav-logo-img">
-    </a>
-    <div class="nav-links">
+<!-- ══ HEADER (BF-01) ══ -->
+<header class="bfh" id="top">
+  <div class="bfh-row">
+    <a class="bfh-brand" href="/" aria-label="Bumper Fix SD, home"><img src="assets/brand/bf-header.svg" alt="Bumper Fix SD" width="240" height="45"></a>
+    <nav class="bfh-nav" aria-label="Primary">
       <a href="services.html">Services</a>
       <a href="pricing.html">Pricing</a>
-      <div class="nav-dropdown">
-        <a href="service-area.html">Service Area</a>
-        <div class="nav-dropdown-menu">
+      <div class="bfh-dd">
+        <a href="service-area.html" aria-haspopup="true">Service Area</a>
+        <div class="bfh-dd-menu">
           <a href="carlsbad.html">Carlsbad</a>
           <a href="chula-vista.html">Chula Vista</a>
           <a href="coronado.html">Coronado</a>
@@ -1002,154 +985,275 @@
           <a href="rancho-bernardo.html">Rancho Bernardo</a>
           <a href="santee.html">Santee</a>
           <a href="vista.html">Vista</a>
-          <a href="service-area.html" class="dd-all">View All Service Areas →</a>
+          <a href="service-area.html" class="bfh-dd-all">All service areas →</a>
         </div>
       </div>
       <a href="contact.html">Contact</a>
-      <a href="tel:+18589880325" class="nav-phone">(858) 988-0325</a>
-      <a href="contact.html" class="nav-cta">Get a Quote</a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-  <div class="mobile-menu" id="mobileMenu">
+    </nav>
+    <a class="bfh-phone" href="tel:+18589880325"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(858) 988-0325</a>
+    <a class="bfh-cta" href="#quote">Get a Repair Quote</a>
+    <a class="bfh-call" href="tel:+18589880325" aria-label="Call Bumper Fix at (858) 988-0325"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+    <button class="bfh-toggle" type="button" aria-expanded="false" aria-controls="bfhMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="bfh-menu" id="bfhMenu" hidden>
     <a href="services.html">Services</a>
     <a href="pricing.html">Pricing</a>
-    <a href="service-area.html">Service Area</a>
+    <details>
+      <summary>Service Area</summary>
+      <a href="carlsbad.html">Carlsbad</a>
+      <a href="chula-vista.html">Chula Vista</a>
+      <a href="coronado.html">Coronado</a>
+      <a href="downtown-san-diego.html">Downtown San Diego</a>
+      <a href="el-cajon.html">El Cajon</a>
+      <a href="escondido.html">Escondido</a>
+      <a href="la-jolla.html">La Jolla</a>
+      <a href="mira-mesa.html">Mira Mesa</a>
+      <a href="mission-valley.html">Mission Valley</a>
+      <a href="national-city.html">National City</a>
+      <a href="ocean-beach.html">Ocean Beach</a>
+      <a href="oceanside.html">Oceanside</a>
+      <a href="pacific-beach.html">Pacific Beach</a>
+      <a href="poway.html">Poway</a>
+      <a href="rancho-bernardo.html">Rancho Bernardo</a>
+      <a href="santee.html">Santee</a>
+      <a href="vista.html">Vista</a>
+      <a href="service-area.html">All service areas</a>
+    </details>
     <a href="contact.html">Contact</a>
-    <a href="carlsbad.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Carlsbad</a>
-    <a href="chula-vista.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Chula Vista</a>
-    <a href="coronado.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Coronado</a>
-    <a href="downtown-san-diego.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Downtown San Diego</a>
-    <a href="el-cajon.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ El Cajon</a>
-    <a href="escondido.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Escondido</a>
-    <a href="la-jolla.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ La Jolla</a>
-    <a href="mira-mesa.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Mira Mesa</a>
-    <a href="mission-valley.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Mission Valley</a>
-    <a href="national-city.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ National City</a>
-    <a href="ocean-beach.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Ocean Beach</a>
-    <a href="oceanside.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Oceanside</a>
-    <a href="pacific-beach.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Pacific Beach</a>
-    <a href="poway.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Poway</a>
-    <a href="rancho-bernardo.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Rancho Bernardo</a>
-    <a href="santee.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Santee</a>
-    <a href="vista.html" style="font-size:13px;padding:8px 0;color:rgba(255,255,255,0.55);">↳ Vista</a>
-    <a href="tel:+18589880325" class="mm-phone">(858) 988-0325</a>
-    <a href="contact.html" class="mm-cta">Get a Quote →</a>
-  </div>
-  <div class="avail-bar" id="availBar">
-    <div class="avail-left">
-      <div class="avail-pill"><div class="avail-dot"></div> Taking Appointments</div>
-      <div class="avail-divider"></div>
-      <div class="avail-slots" id="availSlots"></div>
-      <div class="avail-divider"></div>
-      <div class="avail-zone">📍 Serving <strong>San Diego County</strong> now</div>
-    </div>
-    <div class="avail-right">
-      <a href="tel:+18589880325" class="avail-phone">(858) 988-0325</a>
-      <a href="#quote" class="avail-cta">Get a Quote</a>
+    <div class="bfh-menu-cta">
+      <a class="primary" href="#quote">Get a Repair Quote</a>
+      <a class="ghost" href="tel:+18589880325">Call (858) 988-0325</a>
     </div>
   </div>
-</div>
+</header>
 
-<!-- ══ HERO ══ -->
-<section class="hero">
-  <div class="hero-left">
-    <div class="hero-left-bg"></div>
-    <div class="hero-left-texture"></div>
-    <div class="hero-badge"><div class="badge-pulse"></div> Mobile Bumper Repair · San Diego County</div>
-    <h1 class="hero-title-fall" aria-label="Bumper repair, without the body shop.">
-      <span class="hero-line">BUMPER REPAIR,</span>
-      <span class="hero-line">WITHOUT THE</span>
-      <span class="hero-line hero-line-red">BODY SHOP.</span>
-    </h1>
-    <p class="hero-desc">Bumper Fix delivers mobile cosmetic bumper repair across San Diego County for drivers who want clean results without shop delays, shop overhead, or losing their vehicle for days.</p>
-    <div class="hero-actions">
-      <a href="#quote" class="btn-primary">Get a Quote</a>
-      <a href="sms:+18589880325" class="btn-sms">Text a Photo</a>
-    </div>
-    <div class="hero-trust">
-      <div class="trust-item"><div class="trust-num">500+</div><div class="trust-label">Repairs<br>Completed</div></div>
-      <div class="trust-item"><div class="trust-num">Same-Day</div><div class="trust-label">Availability</div></div>
-      <div class="trust-item"><div class="trust-num">Mobile</div><div class="trust-label">We Come<br>to You</div></div>
-      <div class="trust-item"><div class="trust-num">Fast Quotes</div><div class="trust-label">Photo Review<br>Available</div></div>
-    </div>
-  </div>
-  <div class="hero-right">
-    <div class="hero-map">
-      <iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d212948.1268398!2d-117.28!3d32.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9530fad921e4b%3A0xd3a21fdfd15df79!2sSan%20Diego%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000"
-        title="Bumper Fix — San Diego County Service Area">
-      </iframe>
-      <div class="hero-map-pin">
-        <div class="hero-map-pin-body"><span>🔧</span></div>
+<!-- ══ HERO (BF-02) ══ -->
+<section class="bfx-hero" aria-labelledby="bfx-h1">
+  <div class="bfx-hero-grid">
+    <div>
+      <span class="bfx-eyebrow">Mobile bumper repair · San Diego County</span>
+      <h1 id="bfx-h1">Mobile Bumper Repair <span class="red">in San Diego</span></h1>
+      <p class="bfx-tagline">Restore the form. <span>Remove the damage.</span></p>
+      <p class="bfx-desc">Bumper Fix repairs localized cosmetic bumper damage, including scuffs, scratches, paint transfer, gouges and some plastic cracks, at your home or workplace. Send a photo first and we'll tell you whether the damage suits a mobile repair or needs an in-person inspection.</p>
+      <div class="bfx-actions">
+        <a class="bfx-btn primary" href="#quote">Get a Repair Quote</a>
+        <a class="bfx-btn ghost" href="sms:+18589880325"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h2.2l1.4-2h6.8l1.4 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.6"/></svg>Send a Photo</a>
       </div>
-      <div class="hero-map-label">📍 Serving All of San Diego County</div>
+      <p class="bfx-note">Damage to sensors, mounting points or parts behind the bumper cover may need a facility repair. We'll say so after reviewing your photos.</p>
     </div>
-
+    <figure class="bfx-visual">
+      <svg viewBox="0 0 640 430" role="img" aria-labelledby="bfxArtT bfxArtD">
+        <title id="bfxArtT">Front bumper illustration</title>
+        <desc id="bfxArtD">Front view of a car fascia. The left bumper corner is marked in red as localized damage; the right corner shows the restored contour.</desc>
+        <defs>
+          <linearGradient id="bxBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2F34"/><stop offset="1" stop-color="#131517"/></linearGradient>
+          <linearGradient id="bxBumper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34393F"/><stop offset=".5" stop-color="#1F2226"/><stop offset="1" stop-color="#121416"/></linearGradient>
+          <linearGradient id="bxChrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A7ABB0" stop-opacity="0"/><stop offset=".5" stop-color="#F3F3F0"/><stop offset="1" stop-color="#A7ABB0" stop-opacity="0"/></linearGradient>
+          <radialGradient id="bxGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D9252D" stop-opacity=".22"/><stop offset="1" stop-color="#D9252D" stop-opacity="0"/></radialGradient>
+          <pattern id="bxMesh" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 L3 0 H9 L12 4 L9 8 H3 Z" fill="none" stroke="#3A3F45" stroke-width="1.2"/></pattern>
+          <g id="bxSide">
+            <path d="M120 176 L252 182 L244 204 L134 197 Z" fill="#0B0C0D" stroke="#4A5057" stroke-width="2"/>
+            <path d="M138 186 L240 191" stroke="#F3F3F0" stroke-width="4" stroke-linecap="round"/>
+            <path d="M118 236 L198 242 L190 280 L126 273 Z" fill="url(#bxMesh)" stroke="#4A5057" stroke-width="2"/>
+            <rect x="92" y="296" width="62" height="70" rx="12" fill="#070808" stroke="#2A2E32" stroke-width="2"/>
+          </g>
+        </defs>
+        <path d="M18 120 C180 30 470 26 626 104" fill="none" stroke="url(#bxChrome)" stroke-width="2" opacity=".55"/>
+        <path d="M40 140 C200 64 450 60 610 128" fill="none" stroke="#D9252D" stroke-width="2.5" opacity=".7"/>
+        <ellipse cx="320" cy="372" rx="270" ry="18" fill="#000" opacity=".7"/>
+        <use href="#bxSide"/><use href="#bxSide" transform="translate(640 0) scale(-1 1)"/>
+        <path d="M196 104 C250 74 390 74 444 104 L428 118 C378 96 262 96 212 118 Z" fill="#0E1C2B" stroke="#3A3F45" stroke-width="2"/>
+        <path d="M150 124 C220 104 420 104 490 124 L522 172 L118 172 Z" fill="url(#bxBody)" stroke="#4A5057" stroke-width="2"/>
+        <path d="M270 184 L370 184 L362 204 L278 204 Z" fill="url(#bxMesh)" stroke="#4A5057" stroke-width="2"/>
+        <path d="M100 210 C100 198 108 192 122 193 L518 193 C532 192 540 198 540 210 L548 276 C548 296 536 308 514 309 L126 309 C104 308 92 296 92 276 Z" fill="url(#bxBumper)" stroke="#5A6068" stroke-width="2"/>
+        <path d="M112 214 L528 214" stroke="url(#bxChrome)" stroke-width="2" opacity=".6"/>
+        <path d="M236 240 L404 240 L390 282 L250 282 Z" fill="url(#bxMesh)" stroke="#4A5057" stroke-width="2"/>
+        <path d="M106 306 L534 306 L524 322 L116 322 Z" fill="#0B0C0D" stroke="#2A2E32" stroke-width="2"/>
+        <circle cx="150" cy="262" r="70" fill="url(#bxGlow)"/>
+        <g stroke="#FF4A4F" stroke-width="2.4" stroke-linecap="round"><path d="M104 248 L140 238"/><path d="M102 258 L150 245"/><path d="M106 268 L136 260"/><path d="M110 279 L154 266"/></g>
+        <path d="M98 222 C96 250 98 280 112 300" fill="none" stroke="#D9252D" stroke-width="3" stroke-dasharray="6 5"/>
+        <path d="M542 222 C544 250 542 280 528 300" fill="none" stroke="#F3F3F0" stroke-width="3"/>
+        <g font-family="DM Sans, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing=".08em">
+          <circle cx="112" cy="256" r="6" fill="#D9252D"/><path d="M112 256 L62 334 L24 334" fill="none" stroke="#D9252D" stroke-width="1.5"/>
+          <text x="24" y="356" fill="#F3F3F0">LOCALIZED DAMAGE</text>
+          <circle cx="538" cy="262" r="6" fill="#F3F3F0"/><path d="M538 262 L590 330 L616 330" fill="none" stroke="#A7ABB0" stroke-width="1.5"/>
+          <text x="616" y="352" fill="#A7ABB0" text-anchor="end">RESTORED CONTOUR</text>
+        </g>
+      </svg>
+      <figcaption>Illustration, not a photograph of a customer repair.</figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- ══ TRUST STRIP ══ -->
-<div class="trust-strip">
-  <div class="ts-item"><span>We Come to Your Home or Office</span></div>
-  <div class="ts-item"><span>Cosmetic Bumper &amp; Scratch Repair</span></div>
-  <div class="ts-item"><span>Fast Photo-Based Quotes</span></div>
-  <div class="ts-item"><span>Same-Day Availability When Open</span></div>
-  <div class="ts-item"><span>San Diego County Mobile Service</span></div>
-</div>
-
-<!-- ══ SERVICES ══ -->
-<section id="services">
-  <div class="services-header">
-    <div class="section-tag reveal">Why Drivers Use Bumper Fix</div>
-    <h2 class="section-h reveal">Skip the Shop.<br>Fix the Damage.</h2>
-    <p class="section-p reveal">For cosmetic bumper damage, scuffs, scratches, and paint correction, most drivers do not want body shop delays, body shop overhead, or days without their vehicle. Bumper Fix is built for the faster, cleaner, more convenient option.</p>
+<!-- ══ CONFIDENCE STRIP (BF-03) ══ -->
+<section class="bfc" aria-label="How Bumper Fix works">
+  <div class="bfc-row">
+    <div class="bfc-item"><span class="bfc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><h3>Mobile service</h3><p>Eligible cosmetic repairs at your home or workplace.</p></div></div>
+    <div class="bfc-item"><span class="bfc-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h2.2l1.4-2h6.8l1.4 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.6"/></svg></span><div><h3>Photo-based assessment</h3><p>Send photos first for an initial review of the damage.</p></div></div>
+    <div class="bfc-item"><span class="bfc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c0-4 2.5-6 6-6h10l2 3v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M7 13h4"/></svg></span><div><h3>Bumper-focused repair</h3><p>Localized repair of bumper covers, not general bodywork.</p></div></div>
+    <div class="bfc-item"><span class="bfc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M14 7l3 3"/></svg></span><div><h3>Colour-matched refinishing</h3><p>Where refinishing is part of the repair.</p></div></div>
   </div>
-  <div class="services-grid">
-    <div class="service-card reveal">
-      <div class="sc-icon">🚗</div>
-      <div class="sc-title">Bumper Repair</div>
-      <p class="sc-desc">Cracks, scrapes, gouges, and impact damage repaired and refinished for a clean cosmetic result without the normal body shop process.</p>
-      <div class="sc-time">⏱ Typical mobile service</div>
-      <div class="sc-num">01</div>
+</section>
+
+<!-- ══ DAMAGE IDENTIFICATION (BF-04) ══ -->
+<section class="bfd" id="services" aria-labelledby="bfd-h2">
+  <div class="bfd-wrap">
+    <div class="bfd-head">
+      <span class="bfx-eyebrow">Damage identification</span>
+      <h2 id="bfd-h2">What does your bumper damage look like?</h2>
+      <p>Find the closest match. Each type shows the usual repair direction and whether it may suit a mobile repair. A photo confirms it.</p>
     </div>
-    <div class="service-card reveal">
-      <div class="sc-icon">🎨</div>
-      <div class="sc-title">Color-Matched Paintwork</div>
-      <p class="sc-desc">Refinishing and paint correction designed to restore appearance cleanly and professionally with color-matched repair methods.</p>
-      <div class="sc-time">⏱ Photo review first</div>
-      <div class="sc-num">02</div>
+    <div class="bfd-grid">
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Scuffs and paint transfer illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <g stroke="#D9252D" stroke-width="2" stroke-linecap="round"><path d="M118 40 L130 34"/><path d="M118 47 L136 38"/><path d="M121 53 L141 43"/><path d="M127 58 L144 50"/></g><path d="M112 36 C124 30 140 34 146 46 L140 58 C130 52 118 50 110 46 Z" fill="#D9252D" fill-opacity=".16"/>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">01</span>
+          <h3>Scuffs and paint transfer</h3>
+          <p>Surface marks and colour rubbed on from another vehicle, a wall or a parking post.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Surface correction, with refinishing only if the paint is broken.</p>
+          <span class="bfd-elig ok">Often suitable for mobile repair</span>
+          <a class="bfd-link" href="services.html">View repair options</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Scratches illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <g stroke="#D9252D" stroke-width="1.8" stroke-linecap="round"><path d="M22 40 L96 36"/><path d="M30 45 L88 42.5"/><path d="M52 34.5 L76 33.5"/></g>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">02</span>
+          <h3>Scratches</h3>
+          <p>Lines through the clear coat or paint from keys, brushes or tight parking.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Light scratches may be corrected; deeper ones are filled and refinished.</p>
+          <span class="bfd-elig ok">Often suitable for mobile repair</span>
+          <a class="bfd-link" href="services.html">View repair options</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Deep gouges illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <path d="M56 43 L104 40" stroke="#D9252D" stroke-width="5" stroke-linecap="round"/><path d="M56 43 L104 40" stroke="#0D0E0F" stroke-width="1.6" stroke-linecap="round"/><g transform="translate(116 6)" fill="none" stroke="#D9252D" stroke-width="1.6"><path d="M0 8 H10 L16 18 L22 8 H34"/></g>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">03</span>
+          <h3>Deep gouges</h3>
+          <p>Material removed from the bumper cover, usually at a corner or the lower edge.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Filling, shaping and colour-matched refinishing of the area.</p>
+          <span class="bfd-elig assess">Assessed from photos first</span>
+          <a class="bfd-link" href="sms:+18589880325">Send a photo</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Plastic cracks illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <path d="M66 88 L70 77 L64 70 L72 61 L67 53" fill="none" stroke="#D9252D" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 70 L56 66" stroke="#D9252D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">04</span>
+          <h3>Plastic cracks</h3>
+          <p>Splits in the bumper cover from an impact or a hard knock.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Some cracks can be plastic-repaired and refinished; others mean a new cover.</p>
+          <span class="bfd-elig assess">Cracks near mounts or sensors need inspection</span>
+          <a class="bfd-link" href="sms:+18589880325">Send a photo</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Dents and deformation illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <path d="M112 36 C120 48 122 62 118 78" fill="none" stroke="#D9252D" stroke-width="2.4" stroke-dasharray="5 4"/><path d="M146 48 C134 50 126 58 128 72" fill="none" stroke="#D9252D" stroke-width="2.2"/><path d="M134 44 L126 50 M140 60 L130 62" stroke="#D9252D" stroke-width="1.6" stroke-linecap="round"/>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">05</span>
+          <h3>Dents and deformation</h3>
+          <p>A pushed-in or distorted bumper cover that has lost its shape.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Reshaping where the plastic allows it, then refinishing if needed.</p>
+          <span class="bfd-elig inspect">Parts behind the cover must be checked</span>
+          <a class="bfd-link" href="sms:+18589880325">Request an assessment</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Peeling or damaged paint illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <path d="M34 38 L48 35 L54 41 L66 37 L72 44 L62 50 L50 47 L40 51 L30 45 Z" fill="#D9252D" fill-opacity=".2" stroke="#D9252D" stroke-width="1.8" stroke-linejoin="round"/><g fill="#D9252D"><path d="M80 40 l4 -2 l2 3 l-4 2z"/><path d="M24 54 l4 -1 l1 3 l-4 1z"/></g>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">06</span>
+          <h3>Peeling or damaged paint</h3>
+          <p>Paint or clear coat lifting, flaking or failing on the bumper.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Preparation and colour-matched refinishing of the affected area.</p>
+          <span class="bfd-elig ok">Often suitable for mobile repair</span>
+          <a class="bfd-link" href="services.html">View repair options</a>
+        </div>
+      </article>
+      <article class="bfd-card">
+        <div class="bfd-art"><svg viewBox="0 0 160 96" role="img" aria-label="Broken cover or replacement illustration">
+        <g fill="none" stroke="#A7ABB0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 32 L100 28 C122 27 138 34 146 48 L150 70 C151 80 145 86 136 86 L8 88"/>
+          <path d="M100 28 C108 40 112 60 112 87" stroke-opacity=".55"/>
+          <path d="M6 52 L116 49 C128 49 138 54 145 60" stroke-opacity=".55"/>
+          <path d="M18 62 L78 60 L76 76 L20 77 Z" stroke-opacity=".7"/>
+          <ellipse cx="128" cy="70" rx="9" ry="5.5" stroke-opacity=".7"/>
+        </g>
+        <path d="M118 86 L122 70 L116 58 L128 46" fill="none" stroke="#D9252D" stroke-width="2.4" stroke-linejoin="round"/><path d="M134 50 L148 56 L152 74 C152 80 147 84 140 86" fill="none" stroke="#D9252D" stroke-width="2.2" transform="translate(6 6)"/><circle cx="146" cy="16" r="9" fill="#D9252D"/><path d="M146 11 V17 M146 20.5 V21" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg></div>
+        <div class="bfd-body">
+          <span class="bfd-num">07</span>
+          <h3>Broken cover or replacement</h3>
+          <p>Torn or missing sections, broken mounting tabs, or a bumper hanging loose.</p>
+          <p class="bfd-dir"><strong>Repair direction:</strong> Replacement assessment. If a mobile repair is not the right option, we will tell you.</p>
+          <span class="bfd-elig inspect">May require a repair facility</span>
+          <a class="bfd-link" href="sms:+18589880325">Request an assessment</a>
+        </div>
+      </article>
+      <article class="bfd-card bfd-cta">
+        <div class="bfd-body">
+          <span class="bfd-num">NOT SURE?</span>
+          <h3>Send a photo. Start with an assessment.</h3>
+          <p>A wide shot of the whole bumper, a close-up of the damage and an angled shot that shows depth.</p>
+          <a class="bfd-link" href="sms:+18589880325">Send a photo</a>
+        </div>
+      </article>
     </div>
-    <div class="service-card reveal">
-      <div class="sc-icon">✦</div>
-      <div class="sc-title">Scratch &amp; Scuff Removal</div>
-      <p class="sc-desc">Surface damage and cosmetic blemishes corrected on-site for drivers who want the vehicle looking right again without a full shop stay.</p>
-      <div class="sc-time">⏱ Fast quote response</div>
-      <div class="sc-num">03</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="sc-icon">⚙️</div>
-      <div class="sc-title">Minor Dent Solutions</div>
-      <p class="sc-desc">Eligible dents and cosmetic panel damage reviewed case by case to determine whether mobile repair is the right fit.</p>
-      <div class="sc-time">⏱ Case-dependent</div>
-      <div class="sc-num">04</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="sc-icon">🛡️</div>
-      <div class="sc-title">Convenience-First Service</div>
-      <p class="sc-desc">Home, office, condo, apartment, or workplace appointments designed around your schedule so you do not have to rearrange your week.</p>
-      <div class="sc-time">⏱ We come to you</div>
-      <div class="sc-num">05</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="sc-icon">📱</div>
-      <div class="sc-title">Photo-Based Quoting</div>
-      <p class="sc-desc">Send a photo first. That lets Bumper Fix review the damage quickly and tell you whether the repair is a strong fit for mobile service.</p>
-      <div class="sc-time">⏱ Simple first step</div>
-      <div class="sc-num">06</div>
-    </div>
+    <p class="bfd-safety"><span><strong>Not all bumper damage is cosmetic.</strong> If an impact may have affected parts behind the bumper cover (reinforcement, energy absorbers, mounting points, parking sensors or lights), the repair needs an in-person inspection and may need a repair facility.</span></p>
   </div>
 </section>
 
@@ -2113,13 +2217,13 @@
 <!-- Sticky CTA -->
 <div class="sticky-cta" id="stickyCta">
   <div class="sticky-left">
-    <div class="sticky-brand">BUMPER FIX</div>
-    <div class="sticky-tagline">Mobile Auto Body · San Diego County</div>
+    <div class="sticky-brand"><img src="assets/brand/bf-header.svg" alt="Bumper Fix SD" width="120" height="23" style="display:block"></div>
+    <div class="sticky-tagline">Mobile Bumper Repair · San Diego County</div>
   </div>
   <div class="sticky-actions">
     <a href="tel:+18589880325" class="sticky-phone">(858) 988-0325</a>
-    <a href="contact.html" class="sticky-btn" id="stickyQuoteBtn">Request a Quote</a>
-    <button class="sticky-close" id="stickyClose">×</button>
+    <a href="#quote" class="sticky-btn" id="stickyQuoteBtn">Get a Repair Quote</a>
+    <button class="sticky-close" id="stickyClose" type="button" aria-label="Dismiss">×</button>
   </div>
 </div>
 
@@ -2191,10 +2295,20 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 })();
 
 // ── HAMBURGER ──────────────────────────────────────────────────
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
-mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+(function () {
+  const btn = document.querySelector('.bfh-toggle'), menu = document.getElementById('bfhMenu');
+  if (!btn || !menu) return;
+  const setOpen = (open, returnFocus) => {
+    btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.hidden = !open;
+    if (open) { const first = menu.querySelector('a, summary'); if (first) first.focus(); }
+    else if (returnFocus) btn.focus();
+  };
+  btn.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true', false));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false, false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) setOpen(false, true); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 980 && !menu.hidden) setOpen(false, false); });
+})();
 
 // ── SCROLL BEHAVIORS ───────────────────────────────────────────
 const topbar = document.querySelector('.topbar');
@@ -2202,21 +2316,12 @@ const availBar = document.getElementById('availBar');
 const stickyCta = document.getElementById('stickyCta');
 let stickyDismissed = false;
 
-// Dynamic availability
+// Availability counter removed (BF-00V §6: no fabricated scarcity)
 const hr = new Date().getHours();
-const slotsEl = availBar.querySelector('.avail-slots');
-if (slotsEl) {
-  if (hr>=7&&hr<12) slotsEl.innerHTML='⚡ <strong>3 spots</strong> open this morning';
-  else if (hr>=12&&hr<16) slotsEl.innerHTML='⚡ <strong>2 spots</strong> left this afternoon';
-  else if (hr>=16&&hr<20) slotsEl.innerHTML='⚡ <strong>1 spot</strong> left today';
-  else slotsEl.innerHTML='⚡ Booking for tomorrow';
-}
 
 window.addEventListener('scroll', () => {
   const y = window.scrollY;
   // Topbar hide/show
-  if (y > 120) { topbar.classList.add('hidden'); availBar.classList.add('visible'); }
-  else { topbar.classList.remove('hidden'); availBar.classList.remove('visible'); }
   // Sticky CTA
   if (!stickyDismissed && y > window.innerHeight * 0.7) stickyCta.classList.add('visible');
   else if (y < 200) stickyCta.classList.remove('visible');
