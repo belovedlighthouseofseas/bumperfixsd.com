@@ -1,0 +1,28 @@
+{
+ "_note": "Layout sample for review only (?cases=sample). Never publish.",
+ "cases": [
+  {
+   "title": "Rear bumper corner scuff (sample layout)",
+   "vehicle": "Vehicle year, make and model",
+   "damage": "Original damage condition as documented",
+   "area": "Repair area, e.g. rear left corner",
+   "assessment": "What the photo review and inspection found",
+   "procedure": "Repair procedure actually performed",
+   "duration": "Verified duration, if recorded",
+   "price": "Verified price, if the customer authorizes it",
+   "result": "Result and any limitations",
+   "before": {
+    "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20800%22%3E%3Crect%20width%3D%221200%22%20height%3D%22800%22%20fill%3D%22%231E2124%22%2F%3E%3Cg%20transform%3D%22translate(150%20180)%20scale(5.6)%22%20fill%3D%22none%22%20stroke%3D%22%23A7ABB0%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M6%2032%20L100%2028%20C122%2027%20138%2034%20146%2048%20L150%2070%20C151%2080%20145%2086%20136%2086%20L8%2088%22%2F%3E%3Cpath%20d%3D%22M6%2052%20L116%2049%20C128%2049%20138%2054%20145%2060%22%20stroke-opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M18%2062%20L78%2060%20L76%2076%20L20%2077%20Z%22%20stroke-opacity%3D%22.7%22%2F%3E%3Cg%20stroke%3D%22%23D9252D%22%3E%3Cpath%20d%3D%22M118%2040%20L130%2034%22%2F%3E%3Cpath%20d%3D%22M118%2047%20L136%2038%22%2F%3E%3Cpath%20d%3D%22M121%2053%20L141%2043%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ctext%20x%3D%22600%22%20y%3D%22760%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2234%22%20fill%3D%22%237C8188%22%3ESAMPLE%20ILLUSTRATION%20%E2%80%94%20NOT%20A%20REPAIR%20PHOTO%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "alt": "Sample illustration of a scuffed bumper corner"
+   },
+   "after": {
+    "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20800%22%3E%3Crect%20width%3D%221200%22%20height%3D%22800%22%20fill%3D%22%231E2124%22%2F%3E%3Cg%20transform%3D%22translate(150%20180)%20scale(5.6)%22%20fill%3D%22none%22%20stroke%3D%22%23A7ABB0%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M6%2032%20L100%2028%20C122%2027%20138%2034%20146%2048%20L150%2070%20C151%2080%20145%2086%20136%2086%20L8%2088%22%2F%3E%3Cpath%20d%3D%22M6%2052%20L116%2049%20C128%2049%20138%2054%20145%2060%22%20stroke-opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M18%2062%20L78%2060%20L76%2076%20L20%2077%20Z%22%20stroke-opacity%3D%22.7%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22600%22%20y%3D%22760%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2234%22%20fill%3D%22%237C8188%22%3ESAMPLE%20ILLUSTRATION%20%E2%80%94%20NOT%20A%20REPAIR%20PHOTO%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "alt": "Sample illustration of the same corner without damage"
+   },
+   "quote": {
+    "text": "Customer statement, only with written permission.",
+    "by": "Customer name or initials, as authorized"
+   }
+  }
+ ]
+}
