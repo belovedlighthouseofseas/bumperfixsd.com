@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 84" width="318" height="84">
+
+  <!-- Shield badge -->
+  <path d="M4,4 L70,4 L70,54 Q37,76 4,54 Z" fill="#D92626"/>
+  <!-- Top highlight for depth -->
+  <path d="M4,4 L70,4 L70,34 Q37,22 4,34 Z" fill="rgba(255,255,255,0.09)"/>
+  <!-- Shield border -->
+  <path d="M4,4 L70,4 L70,54 Q37,76 4,54 Z"
+        fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+
+  <!-- Left headlight -->
+  <rect x="10" y="18" width="14" height="10" rx="2.5"
+        fill="white" opacity="0.93"/>
+  <!-- Right headlight -->
+  <rect x="46" y="18" width="14" height="10" rx="2.5"
+        fill="white" opacity="0.93"/>
+
+  <!-- Center grille bars -->
+  <rect x="27" y="19.5" width="16" height="2"   rx="1" fill="rgba(255,255,255,0.38)"/>
+  <rect x="27" y="23.5" width="16" height="2"   rx="1" fill="rgba(255,255,255,0.38)"/>
+  <rect x="27" y="27.5" width="16" height="2"   rx="1" fill="rgba(255,255,255,0.38)"/>
+
+  <!-- Bumper — main arc -->
+  <path d="M6,37 Q37,53 68,37"
+        fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Bumper — body crease -->
+  <path d="M9,46 Q37,60 65,46"
+        fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="2.5"
+        stroke-linecap="round"/>
+
+  <!-- BUMPER wordmark -->
+  <text x="84" y="40"
+        font-family="Impact, 'Arial Black', 'Helvetica Neue', sans-serif"
+        font-size="34" fill="#FFFFFF" letter-spacing="3">BUMPER</text>
+
+  <!-- Thin rule -->
+  <line x1="84" y1="47" x2="314" y2="47"
+        stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- FIX wordmark -->
+  <text x="84" y="74"
+        font-family="Impact, 'Arial Black', 'Helvetica Neue', sans-serif"
+        font-size="34" fill="#D92626" letter-spacing="14">FIX</text>
+
+  <!-- SAN DIEGO tagline -->
+  <text x="86" y="83"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="9" fill="rgba(255,255,255,0.3)"
+        letter-spacing="4.5" font-weight="600">SAN DIEGO</text>
+
+</svg>
