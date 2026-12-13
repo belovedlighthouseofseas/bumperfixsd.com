@@ -1,4 +1,7 @@
-# Bumper Fix SD — Session 03 closeout and release-readiness report (BF-09 … BF-12)
+# Bumper Fix SD — release-readiness report (BF-01 … BF-12 + full build)
+
+> **Full-build update (2026-12-13, commit 3d972ee):** four service pages (scratch, crack, paint, dent), all 17 city pages + services hub + service-area hub + contact rebuilt from one template, privacy page (draft for owner review), booking copy rewritten, floating widgets fixed, review sample removed. 27 public pages; 54/54 page-viewport checks pass; 27 internal link targets, 0 dead; 27 unique titles; **0 sentences shared with AutoPaintSD.com** (was 77 on the homepage alone); axe WCAG 2.2 AA clean on all 26 checked pages except disabled past dates in the booking calendar (exempt); city-page main-content overlap ≈41% (shared parts are navigation labels and the brand tagline); sitemap 26 URLs. Superseded items below are marked ✔.
+
 
 Branch `session-01-identity` @ `0c59e8e` (Sessions 01–03). Production `main` = `c6d3ffa`, untouched.
 Protected previews (Vercel sign-in, `X-Robots-Tag: noindex`):
@@ -74,11 +77,11 @@ Article backlog (BF-SEO04), one need each: identifying bumper damage · plastic 
 ## Known defects and limitations
 1. **Quote destination not decided** — interim text-message hand-off (customer must press Send).
 2. **Two Vercel projects deploy this repository** (`bumperfixsd-com` and `bumperfixtestnet1`, different teams); both build production from `main`. Confirm which one owns www.bumperfixsd.com and disconnect the other before release.
-3. Booking calendar: inherited, not tested end-to-end (would send real verification texts); still contains 8 Auto Paint SD sentences.
-4. 17 city pages, `services.html`, `service-area.html`, `contact.html` bodies still carry inherited copy and some low-contrast inherited components.
-5. Floating chat widgets overlap content on small screens.
-6. `assets/cases.sample.json` (review sample) — remove before release or keep unreferenced (it only loads with `?cases=sample`).
-7. No privacy-policy page; footer carries a data-use statement only.
+3. Booking calendar: inherited logic, not tested end-to-end (would send real verification texts). Copy rewritten (no Auto Paint SD sentences left).
+4. ✔ Resolved in the full build: city pages, services, service area and contact rewritten; inherited components gone.
+5. ✔ Resolved: WhatsApp float hidden under 980 px (WhatsApp stays in the footer/contact page); quick-answers button moved clear of the sticky bar.
+6. ✔ Resolved: review sample removed.
+7. Privacy page added as a **draft** (`privacy.html`) describing the actual data flows (prepared text message, booking verification via Twilio, Vercel hosting, Google Fonts). Owner/legal review before release.
 
 ## Owner information still needed
 - Quote request destination (email, CRM or database) — final step
@@ -91,7 +94,7 @@ Article backlog (BF-SEO04), one need each: identifying bumper damage · plastic 
 ## Deployment instructions (after explicit owner authorization)
 1. Confirm the production Vercel project for www.bumperfixsd.com; disconnect the duplicate project from the repository.
 2. Decide the quote destination and replace the interim handler (optional before release — the interim does not lose leads silently).
-3. Optionally delete `assets/cases.sample.json`.
+3. Review `privacy.html` (draft).
 4. Merge `session-01-identity` into `main` (fast-forward) and push. Vercel builds production.
 5. Verify on www.bumperfixsd.com: home and 3 city pages load, header/menu, quote form ready state, `/pricing.html` → `/#pricing` (301), `/robots.txt`, `/sitemap.xml`, `/brand/*` returns 404.
 6. Submit `https://www.bumperfixsd.com/sitemap.xml` in Search Console.
